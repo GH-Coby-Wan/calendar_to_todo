@@ -1,0 +1,46 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+
+# Azure Functions local settings (contains secrets)
+local.settings.json
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+
+# Azure
+.azure/
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Secrets
+**/local.settings.json
+**/*secrets*
+**/*keys*
+
+# Deployment packages
+*.zip
+publish/
+
+# Exclude ALL build output that might contain secrets
+**/bin/
+**/obj/
